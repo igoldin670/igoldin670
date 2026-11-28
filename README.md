@@ -16,6 +16,27 @@ My projects explore different parts of that process: learning from a larger mode
 
 [Explore my repositories](https://github.com/igoldin670?tab=repositories) · [Follow the distillation experiment](https://github.com/igoldin670/on-policy-distillation/tree/dev)
 
+## Featured project
+
+### PrefDisco Laptop Pilot
+
+**Can one clarifying question make a math explanation more useful while keeping the math right?**
+
+<a href="https://github.com/igoldin670/PrefDisco#laptop-run-results">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/prefdisco-mobile.svg">
+    <img src="assets/prefdisco.svg" alt="Across four paired math problems, question only scored 4 out of 4 with sound reasoning and 1.00 out of 2 for preference match. One clarification and full persona each scored 2 out of 4 and 1.25 out of 2." width="100%">
+  </picture>
+</a>
+
+I recreated one experiment from PrefDisco (ICLR 2026) using quantized Qwen3.8-27B on a laptop with 6 GiB of VRAM and partial GPU offload. The pilot generated 15 answers across five MATH problems under three conditions. Four problems entered the paired comparison.
+
+The school bus problem accounted for the full gain in preference match. A clarification led the model to add a comparison table and a numerical check while keeping the answer correct.
+
+`Python` · `llama.cpp` · `Qwen` · `CUDA`
+
+[Code & results](https://github.com/igoldin670/PrefDisco#laptop-run-results) · [Read the study (PDF)](https://github.com/igoldin670/PrefDisco/blob/main/docs/PrefDisco_Laptop_Study.pdf)
+
 ## Selected work
 
 ### 01 / On-Policy Distillation

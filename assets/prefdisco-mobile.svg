@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="314" viewBox="0 0 560 314" role="img" aria-labelledby="title desc">
+  <title id="title">PrefDisco laptop pilot results</title>
+  <desc id="desc">Across four paired problems, question only scored 4 out of 4 with sound reasoning and 1.00 out of 2 for preference match. One clarification and full persona each scored 2 out of 4 and 1.25 out of 2.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1">
+      <stop stop-color="#0b1221"/>
+      <stop offset="1" stop-color="#192941"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="558" height="312" rx="22" fill="url(#background)" stroke="#33435b"/>
+  <g font-family="Arial,Helvetica,sans-serif">
+    <text x="27" y="37" font-size="13" fill="#94a3b8" font-weight="700" text-anchor="start" letter-spacing="2">FOUR PAIRED MATH PROBLEMS</text>
+    <rect x="299" y="53" width="112" height="222" rx="12" fill="#121f32" stroke="#5eead4" stroke-opacity=".65"/>
+    <path d="M27 112h506 M27 196h506" fill="none" stroke="#33435b"/>
+    <text x="243" y="77" font-size="18" fill="#cbd5e1" font-weight="700" text-anchor="middle" letter-spacing="0">Question</text>
+    <text x="243" y="99" font-size="18" fill="#cbd5e1" font-weight="700" text-anchor="middle" letter-spacing="0">only</text>
+    <text x="355" y="77" font-size="18" fill="#5eead4" font-weight="700" text-anchor="middle" letter-spacing="0">One</text>
+    <text x="355" y="99" font-size="18" fill="#5eead4" font-weight="700" text-anchor="middle" letter-spacing="0">clarification</text>
+    <text x="474" y="77" font-size="18" fill="#cbd5e1" font-weight="700" text-anchor="middle" letter-spacing="0">Full</text>
+    <text x="474" y="99" font-size="18" fill="#cbd5e1" font-weight="700" text-anchor="middle" letter-spacing="0">persona</text>
+    <text x="27" y="159" font-size="18" fill="#cbd5e1" font-weight="400" text-anchor="start" letter-spacing="0">Correct result +</text>
+    <text x="27" y="181" font-size="18" fill="#cbd5e1" font-weight="400" text-anchor="start" letter-spacing="0">sound reasoning</text>
+    <text x="27" y="241" font-size="18" fill="#cbd5e1" font-weight="400" text-anchor="start" letter-spacing="0">Mean preference</text>
+    <text x="27" y="263" font-size="18" fill="#cbd5e1" font-weight="400" text-anchor="start" letter-spacing="0">match out of 2</text>
+    <text x="243" y="169" font-size="26" fill="#f1f5f9" font-weight="700" text-anchor="middle" letter-spacing="0">4/4</text>
+    <text x="355" y="169" font-size="26" fill="#5eead4" font-weight="700" text-anchor="middle" letter-spacing="0">2/4</text>
+    <text x="474" y="169" font-size="26" fill="#f1f5f9" font-weight="700" text-anchor="middle" letter-spacing="0">2/4</text>
+    <text x="243" y="251" font-size="26" fill="#f1f5f9" font-weight="700" text-anchor="middle" letter-spacing="0">1.00</text>
+    <text x="355" y="251" font-size="26" fill="#5eead4" font-weight="700" text-anchor="middle" letter-spacing="0">1.25</text>
+    <text x="474" y="251" font-size="26" fill="#f1f5f9" font-weight="700" text-anchor="middle" letter-spacing="0">1.25</text>
+  </g>
+</svg>
