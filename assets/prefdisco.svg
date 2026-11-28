@@ -1,27 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1120" height="238" viewBox="0 0 1120 238" role="img" aria-labelledby="title desc">
   <title id="title">PrefDisco laptop pilot results</title>
   <desc id="desc">Across four paired problems, question only scored 4 out of 4 with sound reasoning and 1.00 out of 2 for preference match. One clarification and full persona each scored 2 out of 4 and 1.25 out of 2.</desc>
-  <defs>
-    <linearGradient id="background" x2="1" y2="1">
-      <stop stop-color="#0b1221"/>
-      <stop offset="1" stop-color="#192941"/>
-    </linearGradient>
-  </defs>
-  <rect x="1" y="1" width="1118" height="236" rx="22" fill="url(#background)" stroke="#33435b"/>
+  <rect x="1" y="1" width="1118" height="236" rx="22" fill="#f8f5ef" stroke="#c4cbc8"/>
   <g font-family="Arial,Helvetica,sans-serif">
-    <text x="40" y="35" font-size="13" fill="#94a3b8" font-weight="700" text-anchor="start" letter-spacing="2">FOUR PAIRED MATH PROBLEMS</text>
-    <rect x="669" y="53" width="198" height="153" rx="12" fill="#121f32" stroke="#5eead4" stroke-opacity=".65"/>
-    <path d="M40 101h1040 M40 155h1040" fill="none" stroke="#33435b"/>
-    <text x="560" y="80" font-size="20" fill="#cbd5e1" font-weight="700" text-anchor="middle" letter-spacing="0">Question only</text>
-    <text x="768" y="80" font-size="20" fill="#5eead4" font-weight="700" text-anchor="middle" letter-spacing="0">One clarification</text>
-    <text x="974" y="80" font-size="20" fill="#cbd5e1" font-weight="700" text-anchor="middle" letter-spacing="0">Full persona</text>
-    <text x="40" y="135" font-size="20" fill="#cbd5e1" font-weight="400" text-anchor="start" letter-spacing="0">Correct result + sound reasoning</text>
-    <text x="40" y="192" font-size="20" fill="#cbd5e1" font-weight="400" text-anchor="start" letter-spacing="0">Mean preference match out of 2</text>
-    <text x="560" y="135" font-size="26" fill="#f1f5f9" font-weight="700" text-anchor="middle" letter-spacing="0">4/4</text>
-    <text x="768" y="135" font-size="26" fill="#5eead4" font-weight="700" text-anchor="middle" letter-spacing="0">2/4</text>
-    <text x="974" y="135" font-size="26" fill="#f1f5f9" font-weight="700" text-anchor="middle" letter-spacing="0">2/4</text>
-    <text x="560" y="192" font-size="26" fill="#f1f5f9" font-weight="700" text-anchor="middle" letter-spacing="0">1.00</text>
-    <text x="768" y="192" font-size="26" fill="#5eead4" font-weight="700" text-anchor="middle" letter-spacing="0">1.25</text>
-    <text x="974" y="192" font-size="26" fill="#f1f5f9" font-weight="700" text-anchor="middle" letter-spacing="0">1.25</text>
+    <text x="40" y="35" font-size="13" fill="#52616a" font-weight="700" text-anchor="start" letter-spacing="2">FOUR PAIRED MATH PROBLEMS</text>
+    <rect x="669" y="53" width="198" height="153" rx="12" fill="#eaf0f0" stroke="#8fa5a6"/>
+    <path d="M40 101h1040 M40 155h1040" fill="none" stroke="#c4cbc8"/>
+    <text x="560" y="80" font-size="20" fill="#3f4d55" font-weight="700" text-anchor="middle" letter-spacing="0">Question only</text>
+    <text x="768" y="80" font-size="20" fill="#315b6a" font-weight="700" text-anchor="middle" letter-spacing="0">One clarification</text>
+    <text x="974" y="80" font-size="20" fill="#3f4d55" font-weight="700" text-anchor="middle" letter-spacing="0">Full persona</text>
+    <text x="40" y="135" font-size="20" fill="#3f4d55" font-weight="400" text-anchor="start" letter-spacing="0">Correct result + sound reasoning</text>
+    <text x="40" y="192" font-size="20" fill="#3f4d55" font-weight="400" text-anchor="start" letter-spacing="0">Mean preference match out of 2</text>
+    <text x="560" y="135" font-size="26" fill="#24323a" font-weight="700" text-anchor="middle" letter-spacing="0">4/4</text>
+    <text x="768" y="135" font-size="26" fill="#315b6a" font-weight="700" text-anchor="middle" letter-spacing="0">2/4</text>
+    <text x="974" y="135" font-size="26" fill="#24323a" font-weight="700" text-anchor="middle" letter-spacing="0">2/4</text>
+    <text x="560" y="192" font-size="26" fill="#24323a" font-weight="700" text-anchor="middle" letter-spacing="0">1.00</text>
+    <text x="768" y="192" font-size="26" fill="#315b6a" font-weight="700" text-anchor="middle" letter-spacing="0">1.25</text>
+    <text x="974" y="192" font-size="26" fill="#24323a" font-weight="700" text-anchor="middle" letter-spacing="0">1.25</text>
   </g>
 </svg>

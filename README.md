@@ -39,7 +39,7 @@ The school bus problem accounted for the full gain in preference match. A clarif
 
 ## Selected work
 
-### 01 / On-Policy Distillation
+### On-Policy Distillation
 
 **Can a small language model learn from feedback on responses it writes itself?**
 
@@ -58,7 +58,7 @@ An educational adaptation of Generalized Knowledge Distillation using Qwen model
 
 [Project & evidence](https://github.com/igoldin670/on-policy-distillation) · [Guided notebooks](https://github.com/igoldin670/on-policy-distillation/tree/dev/notebooks)
 
-### 02 / Music Recommendation System
+### Music Recommendation System
 
 <a href="https://github.com/igoldin670/Music-Recommendation-System">
   <picture>
@@ -73,7 +73,7 @@ From messy interaction logs to personalized song recommendations. This project a
 
 [Explore the recommendation pipeline](https://github.com/igoldin670/Music-Recommendation-System)
 
-### 03 / TDEE Calorie Predictor
+### TDEE Calorie Predictor
 
 <a href="https://github.com/igoldin670/calorie-predictor">
   <picture>
