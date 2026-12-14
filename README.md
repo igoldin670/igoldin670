@@ -1,99 +1,55 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/banner-mobile-static.png">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-static.png">
-  <source media="(max-width: 600px)" srcset="assets/banner-mobile.svg">
-  <img src="assets/banner.svg" alt="Isaac Goldin. From the math to the model." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/intro-dark.svg">
+  <img src="assets/intro-light.svg" alt="Isaac Goldin. I like to find out if a paper holds up, fit big models on a small laptop, and build things I can host myself." width="100%">
 </picture>
 
-<p align="center">
-  <strong>Pursuing a B.S. in Data Science at Rutgers University–New Brunswick</strong><br>
-  Computer Science track · Minors in Computer Science and Mathematics
-</p>
+Hi, I'm Isaac. I study Data Science at Rutgers–New Brunswick, on the Computer Science track, with minors in Computer Science and Math.
 
-I'm Isaac Goldin, a Rutgers Data Science student building language-model experiments, recommendation systems, and practical ML applications. I like connecting the math to working code, testing the assumptions, and explaining what the results actually show.
+Recently I've been working with LLMs, and I have some data science projects too, including a [music recommender](https://github.com/igoldin670/Music-Recommendation-System) and a [calorie predictor](https://github.com/igoldin670/calorie-predictor).
 
-My projects explore different parts of that process: learning from a larger model, finding useful patterns in listening data, and turning predictions into an interface someone can use.
+## Lately
 
-[Explore my repositories](https://github.com/igoldin670?tab=repositories) · [Follow the distillation experiment](https://github.com/igoldin670/on-policy-distillation/tree/dev)
+### [Qwen weight editing](https://github.com/igoldin670/qwen-weight-editing)
 
-## Featured project
+Can a small edit to a model's weights stop it from looping on math problems, with no fine-tuning? I tested MIT's published patch on Qwen3.5-0.8B, then built a hybrid using columns I picked from Qwen's activations.
 
-### PrefDisco Laptop Pilot
-
-**Can one clarifying question make a math explanation more useful while keeping the math right?**
-
-<a href="https://github.com/igoldin670/PrefDisco#laptop-run-results">
-  <picture>
-    <source media="(max-width: 600px)" srcset="assets/prefdisco-mobile.svg">
-    <img src="assets/prefdisco.svg" alt="Across four paired math problems, question only scored 4 out of 4 with sound reasoning and 1.00 out of 2 for preference match. One clarification and full persona each scored 2 out of 4 and 1.25 out of 2." width="100%">
-  </picture>
+<a href="https://github.com/igoldin670/qwen-weight-editing">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/qwen-dark.svg">
+  <img src="assets/qwen-light.svg" alt="Correct answers out of 16: original 1, MIT patch 10, my hybrid 10." width="100%">
+</picture>
 </a>
 
-I recreated one experiment from PrefDisco (ICLR 2026) using quantized Qwen3.8-27B on a laptop with 6 GiB of VRAM and partial GPU offload. The pilot generated 15 answers across five MATH problems under three conditions. Four problems entered the paired comparison.
+My hybrid tied MIT's patch on correct answers but stopped less reliably. An earlier edit of mine broke the repetition in all four saved replays, yet every one still ran to the token limit. Now I score repetition, stopping and correctness separately.
 
-The school bus problem accounted for the full gain in preference match. A clarification led the model to add a comparison table and a numerical check while keeping the answer correct.
+### [Lost in the Middle](https://github.com/igoldin670/lost-in-the-middle)
 
-`Python` · `llama.cpp` · `Qwen` · `CUDA`
+Does a model miss evidence buried in the middle of a long prompt? Simple lookups showed no drop, so I moved on to real Wikipedia passages.
 
-[Code & results](https://github.com/igoldin670/PrefDisco#laptop-run-results) · [Read the study (PDF)](https://github.com/igoldin670/PrefDisco/blob/main/docs/PrefDisco_Laptop_Study.pdf)
-
-## Selected work
-
-### On-Policy Distillation
-
-**Can a small language model learn from feedback on responses it writes itself?**
-
-<a href="https://github.com/igoldin670/on-policy-distillation/tree/dev">
-  <picture>
-    <source media="(max-width: 600px)" srcset="assets/distillation-mobile.svg">
-    <img src="assets/distillation.svg" alt="Student samples a response, frozen teacher scores its prefixes, and only the student is updated." width="100%">
-  </picture>
+<a href="https://github.com/igoldin670/lost-in-the-middle">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/middle-dark.svg">
+  <img src="assets/middle-light.svg" alt="Answer passage at the start: found. In the middle: missed. At the end: found." width="100%">
+</picture>
 </a>
 
-An educational adaptation of Generalized Knowledge Distillation using Qwen models. The notebooks connect token alignment and probability distributions to supervised fine-tuning, evaluation, and an on-policy training experiment with a continued-SFT comparison.
+Here all three prompts are 7,818 tokens and only the answer passage moves. I picked this question because it had failed in an earlier run, so it shows one real failure and doesn't say how often that happens.
 
-**Progress:** the supervised cold start ran on an A100. The distillation implementation is in place; its full Qwen training results are pending.
+### [On-policy distillation](https://github.com/igoldin670/on-policy-distillation)
 
-`PyTorch` · `Hugging Face` · `Qwen` · `GSM8K`
+Can a 0.8B student get better at math from a 27B teacher's feedback on its own attempts?
 
-[Project & evidence](https://github.com/igoldin670/on-policy-distillation) · [Guided notebooks](https://github.com/igoldin670/on-policy-distillation/tree/dev/notebooks)
-
-### Music Recommendation System
-
-<a href="https://github.com/igoldin670/Music-Recommendation-System">
-  <picture>
-    <source media="(max-width: 600px)" srcset="assets/music-mobile.svg">
-    <img src="assets/music.svg" alt="Listening interactions become ALS user and song factors, then ranked top-10 recommendations." width="100%">
-  </picture>
+<a href="https://github.com/igoldin670/on-policy-distillation">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/distill-dark.svg">
+  <img src="assets/distill-light.svg" alt="Out of 64. Strict matches: original 9, supervised 17, distilled 18. Cut off: 0, 8, 21." width="100%">
+</picture>
 </a>
 
-From messy interaction logs to personalized song recommendations. This project audits and cleans the data, builds implicit-feedback signals, and uses ALS matrix factorization to rank songs. A time-based holdout and ranking metrics compare personalization with a popularity baseline.
+Distillation added one match over supervised training but cut off far more answers, so I kept the supervised model and left the test set untouched. Next I want to try adding a reward for correct answers.
 
-`Python` · `pandas` · `SciPy` · `implicit / ALS`
+## Away from the models
 
-[Explore the recommendation pipeline](https://github.com/igoldin670/Music-Recommendation-System)
+I've also been building things for my home server: a [private photo album](https://github.com/igoldin670/GFPicturebook) for two with React and Django, and a [Nextcloud setup](https://github.com/igoldin670/basement-cloud) with encrypted backups to a second drive.
 
-### TDEE Calorie Predictor
-
-<a href="https://github.com/igoldin670/calorie-predictor">
-  <picture>
-    <source media="(max-width: 600px)" srcset="assets/calorie-mobile.svg">
-    <img src="assets/calorie.svg" alt="User inputs pass through a trained model pipeline into a Streamlit calorie-estimation app." width="100%">
-  </picture>
-</a>
-
-A reproducible prediction pipeline paired with a Streamlit app. Feature engineering, preprocessing, and gradient boosting are packaged together so training and inference use the same transformations. The interface brings the model out of the notebook and makes its estimates accessible.
-
-`scikit-learn` · `Feature engineering` · `Streamlit`
-
-[Explore the model & app](https://github.com/igoldin670/calorie-predictor)
-
-## Tools I work with
-
-**Modeling:** Python · PyTorch · Transformers · scikit-learn<br>
-**Experiments:** pandas · NumPy · Jupyter · Matplotlib<br>
-**Applications & workflow:** Streamlit · Git · GitHub · Google Colab
-
-I aim to make experiments inspectable: record the setup, separate implementation checks from model performance, preserve the evidence, and write explanations that help the next reader understand the decisions.
-
-**A musical side project:** [Spotify to guitar tabs](https://github.com/igoldin670/Current-Song-Playing-Guitar-Tab), connecting the currently playing song with a guitar tab.
+[Everything else →](https://github.com/igoldin670?tab=repositories)
