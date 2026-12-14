@@ -52,4 +52,4 @@ Distillation added one match over supervised training but cut off far more answe
 
 I've also been building things for my home server: a [private photo album](https://github.com/igoldin670/GFPicturebook) for two with React and Django, and a [Nextcloud setup](https://github.com/igoldin670/basement-cloud) with encrypted backups to a second drive.
 
-[Everything else →](https://github.com/igoldin670?tab=repositories)
+[Everything else](https://github.com/igoldin670?tab=repositories)
