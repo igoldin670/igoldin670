@@ -5,7 +5,7 @@
 
 Hi, I'm Isaac. I study Data Science at Rutgers–New Brunswick, on the Computer Science track, with minors in Computer Science and Math.
 
-Recently I've been working with LLMs, and I have some data science projects too, including a [music recommender](https://github.com/igoldin670/Music-Recommendation-System) and a [calorie predictor](https://github.com/igoldin670/calorie-predictor).
+Lately I've been rerunning LLM papers on my laptop to see which results hold up. I have some data science projects too, including a [music recommender](https://github.com/igoldin670/Music-Recommendation-System) and a [calorie predictor](https://github.com/igoldin670/calorie-predictor).
 
 ## Lately
 
@@ -47,6 +47,16 @@ Can a 0.8B student get better at math from a 27B teacher's feedback on its own a
 </a>
 
 Distillation added one match over supervised training but cut off far more answers, so I kept the supervised model and left the test set untouched. Next I want to try adding a reward for correct answers.
+
+### [Neural compression](https://github.com/igoldin670/neural-compression)
+
+If I compress several layers of a network at once, do the losses add up? In ResNet-20 they compound. With every compressed layer cut to 37.5% of its rank, the total loss increase was 1.9 to 2.8 times the sum of the separate ones across five training seeds. Next I want to build a compressor that accounts for pairs of layers.
+
+### [Stockroom Stakes](https://github.com/igoldin670/stockroom-stakes)
+
+You run the buying desk for a gift shop, using real UK sales from the 2011 holiday season. [Play it in your browser](https://igoldin670.github.io/stockroom-stakes/).
+
+My forecast had 17% less error than a four-week average. On the tightest budget, ordering straight from it still earned £237 less than ordering from the average. Adding a stock buffer earned the most on all three budgets.
 
 ## Away from the models
 
